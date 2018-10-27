@@ -43,6 +43,42 @@ A and B are compositional if
     - The complexity of A + B is sum of complexities of A and B
 ```
 
+++
+
+Program complexity increases exponentially with size
+
+
+++
+
+SCALABILITY WALL
+
+++
+
+Event based code only. (often where problems are.)
+
+++
+
+Drop-in replacement
+- easy to read
+- composable / modular
+
+++
+ 
+Not all or nothing 
+
+++
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
